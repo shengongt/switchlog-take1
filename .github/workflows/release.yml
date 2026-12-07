@@ -44,7 +44,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - id: pack
-        uses: canonical/craft-actions@9e2ba9fdd67696644e83f6c1187ea9cd4792fd7d # main
+        uses: canonical/craft-actions/rockcraft-pack@9e2ba9fdd67696644e83f6c1187ea9cd4792fd7d # main
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: rock
