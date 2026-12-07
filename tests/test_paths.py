@@ -1,5 +1,6 @@
 from switchlog import paths
 
+
 def test_override_wins(tmp_path, monkeypatch):
     monkeypatch.setenv("SWITCHLOG_DATA_DIR", str(tmp_path / "o"))
     monkeypatch.setenv("SNAP_USER_COMMON", str(tmp_path / "s"))

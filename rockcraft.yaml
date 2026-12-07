@@ -5,7 +5,7 @@ summary: switchlog CLI in an OCI image
 description: Runs the switchlog command-line tool with data in a mounted volume.
 platforms:
   amd64:
-    run-user: _daemon_
+run-user: _daemon_
 parts:
   switchlog:
     plugin: python
@@ -14,8 +14,7 @@ parts:
     override-prime: |
       craftctl default
       mkdir -p var/lib/switchlog
-      chown 584792:584792
-      var/lib/switchlog
+      chown 584792:584792 var/lib/switchlog
 services:
   switchlog:
     override: replace
